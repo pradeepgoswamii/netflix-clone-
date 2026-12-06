@@ -1,0 +1,124 @@
+*{  
+    margin : 0 ; 
+    padding : 0 ; 
+}
+h1{ 
+    font-size: 50px;
+}
+.bgimg { 
+   
+   height : 100vh;
+   width:100%;
+
+}
+.bgdiv{
+  
+  min-height: 100vh;
+  width: 100%;
+  top: 0;
+  left: 0;
+  background-image:
+    linear-gradient(rgba(0, 0, 0, 0.562), rgb(8, 0, 0)),
+    url("./assit/netbg.jpg");
+  background-size: cover;
+  background-position: center;
+  position:absolute;
+
+}
+.logo{
+height:40px;
+margin-left: 150px;
+margin-top:20px;
+
+ }
+ .top-button{ 
+  position: absolute;
+  height:32px;
+  width:120px; 
+  right: 250px; 
+  top:20px; 
+  color: rgb(255, 246, 246); 
+   background:rgba(18, 16, 16, 0.753) ;
+   border-radius:5px; 
+   font-size:18px; 
+   padding-top: 2px; 
+   padding-bottom: 2px; 
+   border: 1px solid rgba(162, 154, 154, 0.644) ; 
+ }
+ 
+.sign-button{ 
+  background-color: red; 
+    position: absolute;
+  color:white ; 
+  right: 160px; 
+  top: 20px;
+  height: 32px;
+  width : 80px;
+  border-radius: 5px;
+  border: solid red ;
+}
+.h1ul{ 
+  position: absolute ;
+   min-height: 100vh;
+   font-size : 60px; 
+  display: flex;
+  left :400px; 
+  flex-direction: column;
+  top: 150px;
+  font-style: bold; 
+
+  color: white;
+}
+   .h1shows{
+      position: absolute ;
+   min-height: 100vh;
+   font-size : 60px; 
+  display: flex;
+  left :420px; 
+  flex-direction: column;
+  top: 220px;
+  font-style: bold; 
+
+  color: white;
+   }
+   .h3{
+      position: absolute ;
+   min-height: 100vh;
+   font-size : 21px; 
+  display: flex;
+  left :477px; 
+  flex-direction: column;
+  top: 300px;
+  font-style: bold; 
+
+  color: white;
+   }
+
+   .h4{ 
+     position: absolute ;
+   min-height: 100vh;
+  display: flex;
+  
+ left: 382px;
+  flex-direction: column;
+  top: 360px;
+  font-style: bold; 
+
+  color: white;
+   }
+   .email{ 
+      position: absolute ;
+   min-height: 8vh;
+   width: 350px; 
+  display: flex;
+  background: transparent  ;
+ left: 350px;
+  flex-direction: column;
+  top: 395px;
+  font-style: bold; 
+color: rgba(201, 190, 190, 0.849) ;
+border-radius : 4px;
+ padding-right: 220px;
+  padding-top: 20px;
+font-size : 15px;
+   }
