@@ -61,12 +61,13 @@ h1 {
   width: 80px;
   border-radius: 5px;
   border: solid red;
+  font-family: Arial, sans-serif;
 }
 
 .h1ul {
   position: absolute;
   min-height: 100vh;
-  font-size: 60px;
+  font-size: 55px;
   display: flex;
   left: 400px;
   flex-direction: column;
@@ -74,18 +75,20 @@ h1 {
   font-style: bold;
 
   color: white;
+  font-family: Arial, sans-serif;
 }
 
 .h1shows {
   position: absolute;
   min-height: 100vh;
-  font-size: 60px;
+  font-size: 53px;
   display: flex;
-  left: 420px;
+  left: 415px;
   flex-direction: column;
   top: 220px;
   font-style: bold;
   color: white;
+  font-family: Arial, sans-serif;
 }
 
 .h3 {
@@ -97,7 +100,7 @@ h1 {
   flex-direction: column;
   top: 300px;
   font-style: bold;
-
+font-family: Arial, sans-serif;
   color: white;
 }
 
@@ -117,7 +120,7 @@ h1 {
 .email {
   position: absolute;
   min-height: 8vh;
-  width: 130px;
+  width: 119px;
   display: flex;
   background: transparent;
   left: 348px;
@@ -128,7 +131,25 @@ h1 {
   border-radius: 4px;
   padding-right: 220px;
 
-  padding-left: px;
-
+  padding-left: 10px;
+font-family: Arial, sans-serif;
   font-size: 15px;
+}
+
+.getstart {
+    position: absolute;
+  height: 58px;
+  width: 210px;
+
+   background-color: red;
+  color: white;
+    left: 710px;
+  flex-direction: column;
+  top: 395px;
+  font-style: bold;
+   border: solid red;
+   border-radius: 4px;
+    font-family: Arial, sans-serif;
+  font-size: 24px;
+  font-weight: 700;
 }
